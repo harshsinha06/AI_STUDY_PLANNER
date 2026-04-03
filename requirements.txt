@@ -1,0 +1,16 @@
+fastapi
+uvicorn[standard]
+pydantic
+email-validator
+sqlalchemy
+alembic
+langchain
+langchain-openai
+langchain-groq
+groq
+python-jose
+passlib[bcrypt]
+bcrypt==4.0.1
+streamlit
+requests
+python-dotenv
